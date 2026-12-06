@@ -1,0 +1,75 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Business Software | MS Technology</title>
+    <meta name="description" content="Custom business software, CRM and ERP solutions by MS Technology.">
+    <link rel="stylesheet" href="{% static 'core/css/style.css' %}">
+    <link rel="stylesheet" href="{% static 'core/css/service-detail.css' %}">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="{% url 'home' %}">MS Technology</a>
+        <a href="{% url 'home' %}">Home</a>
+        <a href="{% url 'home' %}#contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <section class="service-hero">
+        <p>OUR SERVICES</p>
+        <h1>Custom Business Software Development</h1>
+        <p>We develop custom software solutions to simplify business operations, manage data and improve productivity.</p>
+        <a href="{% url 'home' %}#contact">Get a Free Quote</a>
+    </section>
+
+    <section>
+        <h2>What We Build</h2>
+        <ul>
+            <li>Customer Relationship Management (CRM)</li>
+            <li>Enterprise Resource Planning (ERP)</li>
+            <li>Inventory Management Systems</li>
+            <li>School and College Management Software</li>
+            <li>Business Management Dashboards</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Why Choose Custom Software?</h2>
+        <ul>
+            <li>Designed around your business requirements</li>
+            <li>Centralized data management</li>
+            <li>Improved workflow and productivity</li>
+            <li>Role-based access and permissions</li>
+            <li>Scalable software architecture</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Our Development Process</h2>
+        <ol>
+            <li>Understand your business problems</li>
+            <li>Plan software features and database</li>
+            <li>Develop and test the application</li>
+            <li>Deploy and provide support options</li>
+        </ol>
+    </section>
+
+    <section>
+        <h2>Let's Build Software for Your Business</h2>
+        <p>Share your business requirements with MS Technology.</p>
+        <a href="{% url 'home' %}#contact">Discuss Your Project</a>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 MS Technology. Building Your Digital Future.</p>
+</footer>
+
+</body>
+</html>

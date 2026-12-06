@@ -1,0 +1,78 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+    <link rel="stylesheet" href="{% static 'core/css/service-detail.css' %}"demonstrate
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Development | MS Technology</title>
+    <meta name="description" content="Professional website development services for businesses by MS Technology.">
+    <link rel="stylesheet" href="{% static 'core/css/style.css' %}">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="{% url 'home' %}">MS Technology</a>
+        <a href="{% url 'home' %}">Home</a>
+        <a href="{% url 'home' %}#contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <section class="service-hero">
+        <p>OUR SERVICES</p>
+        <h1>Professional Website Development</h1>
+        <p>
+            We build modern, responsive and user-friendly websites
+            that help businesses grow online.
+        </p>
+        <a href="{% url 'home' %}#contact">Get a Free Quote</a>
+    </section>
+
+    <section>
+        <h2>What We Build</h2>
+        <ul>
+            <li>Business and Corporate Websites</li>
+            <li>Personal and Portfolio Websites</li>
+            <li>Landing Pages</li>
+            <li>Educational Websites</li>
+            <li>Custom Django Websites</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Why Choose MS Technology?</h2>
+        <ul>
+            <li>Mobile-friendly responsive design</li>
+            <li>Modern and professional user interface</li>
+            <li>Secure Django backend development</li>
+            <li>SEO-friendly website structure</li>
+            <li>Support and maintenance options</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Our Development Process</h2>
+        <ol>
+            <li>Understand your business requirements</li>
+            <li>Plan the website structure and design</li>
+            <li>Develop and test the website</li>
+            <li>Launch the website</li>
+        </ol>
+    </section>
+
+    <section>
+        <h2>Ready to Build Your Website?</h2>
+        <p>Tell us about your project. We will contact you to discuss your requirements.</p>
+        <a href="{% url 'home' %}#contact">Start Your Project</a>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 MS Technology. Building Your Digital Future.</p>
+</footer>
+
+</body>
+</html>

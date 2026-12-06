@@ -1,0 +1,85 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce Store | MS Technology</title>
+    <meta name="description" content="Explore an e-commerce store concept by MS Technology.">
+    <link rel="stylesheet" href="{% static 'core/css/style.css' %}">
+    <link rel="stylesheet" href="{% static 'core/css/service-detail.css' %}">
+</head>
+<body>
+
+<header class="service-header">
+    <div class="container">
+        <a href="{% url 'home' %}#work" class="back-link">← Back to Portfolio</a>
+        <a href="{% url 'home' %}" class="brand">MS Technology</a>
+    </div>
+</header>
+
+<main>
+    <section class="service-hero section-pad">
+        <div class="container">
+            <div class="eyebrow">RETAIL · CONCEPT PROJECT</div>
+            <h1>E-commerce <span>Store</span></h1>
+            <p>
+                A modern online shopping experience designed to help businesses
+                showcase products, connect with customers and grow digitally.
+            </p>
+        </div>
+    </section>
+
+    <section class="section-pad">
+        <div class="container">
+            <div class="eyebrow">PROJECT OVERVIEW</div>
+            <h2>Designed for a better shopping experience.</h2>
+            <p>
+                This concept demonstrates how a clean, responsive e-commerce
+                platform can organize products and make online shopping easier.
+                It is a demonstration concept, not a completed client project.
+            </p>
+
+            <div class="service-features">
+                <div>
+                    <h3>Product Catalogue</h3>
+                    <p>Organized product listings with clear descriptions.</p>
+                </div>
+                <div>
+                    <h3>Shopping Experience</h3>
+                    <p>Simple navigation and a user-friendly shopping layout.</p>
+                </div>
+                <div>
+                    <h3>Responsive Design</h3>
+                    <p>A layout designed for desktop, tablet and mobile screens.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-pad">
+        <div class="container">
+            <div class="eyebrow">TECHNOLOGY</div>
+            <h2>Technology & Capabilities</h2>
+            <p>Frontend design · Django backend · Database integration · Responsive UI</p>
+        </div>
+    </section>
+
+    <section class="section-pad">
+        <div class="container">
+            <h2>Have an online store idea?</h2>
+            <p>Let's discuss how MS Technology can help bring your business online.</p>
+            <a href="{% url 'home' %}#contact" class="btn btn-primary">Discuss Your Project →</a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <p>© 2026 MS Technology. Building Your Digital Future.</p>
+    </div>
+</footer>
+
+</body>
+</html>

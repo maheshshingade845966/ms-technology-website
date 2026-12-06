@@ -1,0 +1,167 @@
+
+/* MS Technology - Premium Service Detail Design */
+
+:root {
+    --navy: #10243e;
+    --gold: #c69b45;
+    --light: #f5f7fa;
+    --white: #ffffff;
+    --text: #526174;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: var(--navy);
+    background: var(--white);
+    line-height: 1.7;
+}
+
+header {
+    background: var(--white);
+    padding: 20px 8%;
+    border-bottom: 1px solid #e8edf2;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+nav a {
+    color: var(--navy);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a:first-child {
+    font-size: 23px;
+    font-weight: 800;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.service-hero {
+    padding: 110px 8%;
+    background: linear-gradient(120deg, #10243e, #1c3c60);
+    color: var(--white);
+}
+
+.service-hero p:first-child {
+    color: #e7bd70;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.service-hero h1 {
+    max-width: 750px;
+    font-size: clamp(36px, 5vw, 58px);
+    line-height: 1.15;
+    margin-bottom: 24px;
+}
+
+.service-hero p {
+    max-width: 650px;
+    font-size: 18px;
+    color: #dce5ef;
+    margin-bottom: 30px;
+}
+
+.service-hero a,
+main section:last-child a {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--navy);
+    padding: 14px 28px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.service-hero a:hover,
+main section:last-child a:hover {
+    background: var(--white);
+    transform: translateY(-3px);
+}
+
+main section:not(.service-hero) {
+    padding: 65px 10%;
+}
+
+main section:nth-child(even) {
+    background: var(--light);
+}
+
+main h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+main ul,
+main ol {
+    padding-left: 25px;
+    color: var(--text);
+}
+
+main li {
+    padding: 8px 0;
+    font-size: 17px;
+}
+
+main section:last-child {
+    text-align: center;
+    background: #eef2f7;
+}
+
+main section:last-child p {
+    color: var(--text);
+    margin-bottom: 25px;
+}
+
+footer {
+    text-align: center;
+    background: var(--navy);
+    color: var(--white);
+    padding: 25px;
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 18px 5%;
+    }
+
+    nav {
+        flex-wrap: wrap;
+    }
+
+    .service-hero {
+        padding: 75px 6%;
+    }
+
+    main section:not(.service-hero) {
+        padding: 45px 7%;
+    }
+
+    main h2 {
+        font-size: 26px;
+    }
+}
+
+/* Fix service hero heading visibility */
+
+body .service-hero h1 {
+    color: #ffffff !important;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+

@@ -1,0 +1,75 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI & Automation | MS Technology</title>
+    <meta name="description" content="AI integration and business automation solutions by MS Technology.">
+    <link rel="stylesheet" href="{% static 'core/css/style.css' %}">
+    <link rel="stylesheet" href="{% static 'core/css/service-detail.css' %}">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="{% url 'home' %}">MS Technology</a>
+        <a href="{% url 'home' %}">Home</a>
+        <a href="{% url 'home' %}#contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <section class="service-hero">
+        <p>OUR SERVICES</p>
+        <h1>AI & Business Automation Solutions</h1>
+        <p>Use modern AI and automation technologies to reduce repetitive work, improve efficiency and grow your business.</p>
+        <a href="{% url 'home' %}#contact">Get a Free Quote</a>
+    </section>
+
+    <section>
+        <h2>What We Build</h2>
+        <ul>
+            <li>AI-powered Chatbots</li>
+            <li>Business Workflow Automation</li>
+            <li>AI Integration in Web Applications</li>
+            <li>Automated Email and Notification Systems</li>
+            <li>Custom AI Assistant Solutions</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Benefits of AI & Automation</h2>
+        <ul>
+            <li>Reduce repetitive manual tasks</li>
+            <li>Save business time and effort</li>
+            <li>Improve customer response workflows</li>
+            <li>Organize business processes</li>
+            <li>Make better use of business data</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Our Development Process</h2>
+        <ol>
+            <li>Understand your business workflow</li>
+            <li>Identify suitable automation opportunities</li>
+            <li>Design and develop the solution</li>
+            <li>Test, deploy and improve the system</li>
+        </ol>
+    </section>
+
+    <section>
+        <h2>Ready to Make Your Business Smarter?</h2>
+        <p>Tell us which business tasks you want to automate.</p>
+        <a href="{% url 'home' %}#contact">Discuss Your Project</a>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 MS Technology. Building Your Digital Future.</p>
+</footer>
+
+</body>
+</html>

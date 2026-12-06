@@ -1,0 +1,184 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>School Management Portal | MS Technology</title>
+
+    <meta name="description" content="School Management Portal concept project designed by MS Technology.">
+
+    <link rel="stylesheet" href="{% static 'core/css/style.css' %}">
+    <link rel="stylesheet" href="{% static 'core/css/service-detail.css' %}">
+
+    <style>
+        .portfolio-detail {
+            padding: 100px 8%;
+            background: #f8f9fc;
+            min-height: 100vh;
+        }
+
+        .portfolio-container {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .portfolio-label {
+            color: #b18a42;
+            font-weight: 700;
+            letter-spacing: 2px;
+            font-size: 13px;
+        }
+
+        .portfolio-detail h1 {
+            color: #14213d;
+            font-size: clamp(36px, 5vw, 58px);
+            margin: 18px 0;
+        }
+
+        .portfolio-intro {
+            color: #626b7b;
+            font-size: 18px;
+            line-height: 1.8;
+            max-width: 750px;
+        }
+
+        .portfolio-preview {
+            margin: 45px 0;
+            padding: 45px;
+            min-height: 300px;
+            border-radius: 18px;
+            background: linear-gradient(135deg, #14213d, #263f69);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .portfolio-preview h2 {
+            color: white;
+            font-size: 32px;
+        }
+
+        .portfolio-preview p {
+            color: #e0e5ef;
+        }
+
+        .portfolio-info {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            margin-top: 35px;
+        }
+
+        .portfolio-info article {
+            background: white;
+            padding: 28px;
+            border-radius: 14px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.05);
+        }
+
+        .portfolio-info h3 {
+            color: #14213d;
+            margin-bottom: 12px;
+        }
+
+        .portfolio-info p {
+            color: #626b7b;
+            line-height: 1.7;
+        }
+
+        .portfolio-back {
+            display: inline-block;
+            margin-top: 40px;
+            color: #14213d;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        @media (max-width: 650px) {
+            .portfolio-detail {
+                padding: 70px 6%;
+            }
+
+            .portfolio-info {
+                grid-template-columns: 1fr;
+            }
+
+            .portfolio-preview {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<section class="portfolio-detail">
+    <div class="portfolio-container">
+
+        <span class="portfolio-label">EDUCATION · CONCEPT PROJECT</span>
+
+        <h1>School Management Portal</h1>
+
+        <p class="portfolio-intro">
+            A modern school management portal concept designed to simplify
+            academic administration, student information and daily school
+            operations through one centralized digital platform.
+        </p>
+
+        <div class="portfolio-preview">
+            <h2>School Management System</h2>
+            <p>Smart Administration · Student Records · Academic Management</p>
+        </div>
+
+        <div class="portfolio-info">
+
+            <article>
+                <h3>Project Overview</h3>
+                <p>
+                    This concept demonstrates how schools can organize
+                    student records, manage academic information and
+                    simplify administrative activities.
+                </p>
+            </article>
+
+            <article>
+                <h3>Key Features</h3>
+                <p>
+                    Student Management, Teacher Records, Attendance
+                    Management, Course Information and Academic Reports.
+                </p>
+            </article>
+
+            <article>
+                <h3>Technology</h3>
+                <p>
+                    Django, Python, HTML, CSS and Database Management.
+                </p>
+            </article>
+
+            <article>
+                <h3>Project Goal</h3>
+                <p>
+                    To create a simple, organized and user-friendly
+                    digital management experience for educational
+                    institutions.
+                </p>
+            </article>
+
+        </div>
+
+        <a href="{% url 'home' %}#portfolio" class="portfolio-back">
+            ← Back to Portfolio
+        </a>
+
+    </div>
+</section>
+
+</body>
+</html>

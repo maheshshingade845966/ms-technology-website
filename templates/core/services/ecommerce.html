@@ -1,0 +1,75 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce Solutions | MS Technology</title>
+    <meta name="description" content="Build your online store with MS Technology's e-commerce development services.">
+    <link rel="stylesheet" href="{% static 'core/css/style.css' %}">
+    <link rel="stylesheet" href="{% static 'core/css/service-detail.css' %}">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="{% url 'home' %}">MS Technology</a>
+        <a href="{% url 'home' %}">Home</a>
+        <a href="{% url 'home' %}#contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <section class="service-hero">
+        <p>OUR SERVICES</p>
+        <h1>Powerful E-commerce Solutions</h1>
+        <p>Launch your online store with a professional shopping experience that helps your business sell products online.</p>
+        <a href="{% url 'home' %}#contact">Get a Free Quote</a>
+    </section>
+
+    <section>
+        <h2>What We Build</h2>
+        <ul>
+            <li>Online Shopping Websites</li>
+            <li>Product and Category Management</li>
+            <li>Shopping Cart and Checkout</li>
+            <li>Order Management Systems</li>
+            <li>Admin Dashboard</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Why Choose Our E-commerce Service?</h2>
+        <ul>
+            <li>Mobile-friendly shopping experience</li>
+            <li>Easy product management</li>
+            <li>Secure customer data handling</li>
+            <li>Payment gateway integration options</li>
+            <li>Business growth-focused design</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Our Development Process</h2>
+        <ol>
+            <li>Understand your products and business</li>
+            <li>Plan your online store</li>
+            <li>Develop shopping and order features</li>
+            <li>Test and launch your store</li>
+        </ol>
+    </section>
+
+    <section>
+        <h2>Ready to Start Selling Online?</h2>
+        <p>Tell us about your online store idea. Our team will contact you.</p>
+        <a href="{% url 'home' %}#contact">Start Your Project</a>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 MS Technology. Building Your Digital Future.</p>
+</footer>
+
+</body>
+</html>

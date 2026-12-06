@@ -1,0 +1,86 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Dashboard | MS Technology</title>
+    <meta name="description" content="Explore a business dashboard concept by MS Technology.">
+    <link rel="stylesheet" href="{% static 'core/css/style.css' %}">
+    <link rel="stylesheet" href="{% static 'core/css/service-detail.css' %}">
+</head>
+<body>
+
+<header class="service-header">
+    <div class="container">
+        <a href="{% url 'home' %}#work" class="back-link">← Back to Portfolio</a>
+        <a href="{% url 'home' %}" class="brand">MS Technology</a>
+    </div>
+</header>
+
+<main>
+    <section class="service-hero section-pad">
+        <div class="container">
+            <div class="eyebrow">BUSINESS · CONCEPT PROJECT</div>
+            <h1>Business <span>Dashboard</span></h1>
+            <p>
+                A modern business dashboard concept designed to help teams
+                understand important business information through a clear
+                and organized interface.
+            </p>
+        </div>
+    </section>
+
+    <section class="section-pad">
+        <div class="container">
+            <div class="eyebrow">PROJECT OVERVIEW</div>
+            <h2>Business information, organized.</h2>
+            <p>
+                This concept demonstrates how a centralized dashboard can
+                present business metrics, reports and operational information.
+                It is a demonstration concept, not a completed client project.
+            </p>
+
+            <div class="service-features">
+                <div>
+                    <h3>Business Analytics</h3>
+                    <p>Present important business indicators in one place.</p>
+                </div>
+                <div>
+                    <h3>Reports & Insights</h3>
+                    <p>Organize business information for easier review.</p>
+                </div>
+                <div>
+                    <h3>Responsive Interface</h3>
+                    <p>Designed for desktop, tablet and mobile screens.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-pad">
+        <div class="container">
+            <div class="eyebrow">TECHNOLOGY</div>
+            <h2>Technology & Capabilities</h2>
+            <p>Python · Django · Database integration · Dashboard UI · Responsive design</p>
+        </div>
+    </section>
+
+    <section class="section-pad">
+        <div class="container">
+            <h2>Need a custom business solution?</h2>
+            <p>Let's discuss a digital solution for your business.</p>
+            <a href="{% url 'home' %}#contact" class="btn btn-primary">Discuss Your Project →</a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <p>© 2026 MS Technology. Building Your Digital Future.</p>
+    </div>
+</footer>
+
+</body>
+</html>
