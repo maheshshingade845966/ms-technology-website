@@ -107,3 +107,5 @@ def robots_txt(request):
         open(robots_file, "rb"),
         content_type="text/plain"
     )
+def business_demo(request):
+    return render(request, "core/business_demo.html")
